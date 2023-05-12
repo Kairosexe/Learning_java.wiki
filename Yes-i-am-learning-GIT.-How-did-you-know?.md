@@ -1,4 +1,4 @@
-# APRENDIENDO GIT
+# APRENDIENDO GIT IN SPANGLISH
 
 **`git config`:** Establece valores de configuración para tu usuario, email.
 > Ejemplos:  
