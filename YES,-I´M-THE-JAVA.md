@@ -30,9 +30,13 @@ Los atributos no son mas que variables.
 >       int edad;  
 >       String documento;  
 >       double estatura;  
->       String nacionalidad; 
+>       String nacionalidad;  
+> }
 
 ### CONSTRUCTORES
 Establece un valor inicial para cada uno de los atributos de la clase, por medio de parametros recibidos directamente del contructor.
 
 ![2023-05-14 (5)](https://github.com/Kairosexe/Learning_java/assets/107740360/79eb38ce-aa10-4268-8b4f-cd509124ab04)
+
+### MÉTODOS  
+Son las acciones que puede realizar cierto objeto.
