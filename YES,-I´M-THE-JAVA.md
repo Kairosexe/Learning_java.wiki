@@ -1,11 +1,11 @@
 ### DECLARACIÓN
 ![2023-05-14 (4)](https://github.com/Kairosexe/Learning_java/assets/107740360/3bcb4065-3f68-40ae-a4f5-731c34e07cac)
 
-### DECLARACIÓN Y ASIGNANCIÓN.
-![2023-05-14 (3)](https://github.com/Kairosexe/Learning_java/assets/107740360/994b4d7b-9213-4ca7-ba8f-7dcb4b3d918b)
-
 ### ASIGNANCIÓN
 ![2023-05-14 (2)](https://github.com/Kairosexe/Learning_java/assets/107740360/8f9a88df-14f3-4f36-8fbb-05b61841dfcc)
+
+### DECLARACIÓN Y ASIGNANCIÓN.
+![2023-05-14 (3)](https://github.com/Kairosexe/Learning_java/assets/107740360/994b4d7b-9213-4ca7-ba8f-7dcb4b3d918b)
 
 ***
 
