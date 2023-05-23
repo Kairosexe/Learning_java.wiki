@@ -23,7 +23,7 @@ Si en todos los casos no aciertan, se ejecuta el bloque predeterminado. Por lo t
 (El resultado predeterminado en esta expresión es “myDay = 4;”).  
 ![3 1](https://github.com/Kairosexe/Learning_java/assets/107740360/fea5d506-9842-4ba5-9e3f-bc98b0592a9f)
 
-**Ejemplo Operador ternario:**
+**Ejemplo Operador ternario " ?,: ":**
 ![2023-05-22 (11)](https://github.com/Kairosexe/Learning_java/assets/107740360/dbd2f165-51f7-4cb5-be7c-6f0d6c75e371)  
 Ejemplo en codigo:  
 ![2023-05-22 (16)](https://github.com/Kairosexe/Learning_java/assets/107740360/764cc585-d32f-4190-bdf7-4c93da97700f)
