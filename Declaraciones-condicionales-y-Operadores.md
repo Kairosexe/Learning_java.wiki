@@ -43,14 +43,13 @@ Algunos de los operadores más comunes en Java incluyen:
 
 Es importante tener en cuenta el orden de precedencia de los operadores, ya que esto determina en qué orden se evalúan las expresiones. Por ejemplo, la multiplicación se evalúa antes que la adición en una expresión aritmética.
 
-### Operadores aritméticos en Java  
+### Operadores aritméticos  
 Los operadores aritméticos en Java se utilizan para realizar operaciones matemáticas básicas como suma, resta, multiplicación, división y módulo. A continuación los operadores aritméticos más comunes en Java:
 
 ![Screenshot 2023-05-25 at 12-54-55 ▷ Operadores en Java → 【 Tutorial de Java - 2023 】](https://github.com/Kairosexe/Learning_java/assets/107740360/42106f7b-1ddf-4dc9-a818-e7107b9ca2a8)
 
 NOTA: Es importante tener en cuenta que cuando se usan operaciones con números con punto decimal, el resultado puede ser un número con punto decimal, eso dependerá de si se utiliza un tipo de dato double o float.
 
-Ejemplos:  
 Aquí te muestro algunos ejemplos de operadores aritméticos en código Java:
 
 * Suma (+): Se utiliza para sumar dos números. Por ejemplo: int a = 2 + 3;
@@ -70,12 +69,11 @@ Aquí te muestro algunos ejemplos de operadores aritméticos en código Java:
 
 Cada uno de estos ejemplos utilizan operadores aritméticos básicos para realizar operaciones matemáticas y almacenar el resultado en una variable.
 
-### Operadores de asignación en Java  
+### Operadores de asignación    
 Los operadores de asignación en Java se usan para asignar un valor a una variable. A continuación los operadores de asignación más comunes en Java:
 ![image](https://github.com/Kairosexe/Learning_java/assets/107740360/b9283a09-317e-4311-b28e-7b3880dd75c7)  
 NOTA: Los operadores de asignación pueden ser utilizados con diferentes tipos de datos como int, float, double, etc.
 
-Ejemplos
 Aquí te muestro algunos ejemplos de operadores de asignación en código Java:
 
 * Asignación (=): Se utiliza para asignar un valor a una variable. Por ejemplo: int a = 5;
@@ -104,8 +102,6 @@ Los operadores de comparación en Java se utilizan para comparar dos valores y d
 ![image](https://github.com/Kairosexe/Learning_java/assets/107740360/d4cf6265-85fa-47f7-b3ff-eca79a4708c1)
 
 NOTA: Es importante mencionar que estos operadores devuelven un valor booleano (true o false), y son utilizados en conjunto con estructuras de control como if, while, for para tomar decisiones en el flujo de ejecución del programa.
-
-Ejemplos
 
 Aquí te muestro algunos ejemplos de operadores de comparación o relacionales en código Java:
 
