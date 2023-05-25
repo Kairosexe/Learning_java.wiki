@@ -2,12 +2,12 @@ Básicamente es la característica de los lenguajes de programación de darle or
 Hay que aclarar que las declaraciones condicionales son ejecutadas como tipo de dato booleano, es decir, verdadero o falso.
 
 **Ejemplo if:**  
-SI la condición “if” se cumple, ponme como resultado esta decisión.  
+SI la condición “if” se cumple, retorna como resultado esta decisión.  
 ![1](https://github.com/Kairosexe/Learning_java/assets/107740360/15e22fbc-e086-4ce2-bd6f-c08dec4462ca)
 
 
 **Ejemplo else:**  
-SI la condición “if” no se cumple, ponme como resultado lo de la condición “else”.  
+SI la condición “if” no se cumple, retorna como resultado lo de la condición “else”.  
 ![2](https://github.com/Kairosexe/Learning_java/assets/107740360/314c45e5-629e-46e7-8c5d-e19031af7a19)
 
 
