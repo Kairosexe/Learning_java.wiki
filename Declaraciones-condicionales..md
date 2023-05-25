@@ -69,3 +69,31 @@ Aquí te muestro algunos ejemplos de operadores aritméticos en código Java:
 ![image](https://github.com/Kairosexe/Learning_java/assets/107740360/84e1fa97-5401-47d7-8068-87f8bf93d33f)
 
 Cada uno de estos ejemplos utilizan operadores aritméticos básicos para realizar operaciones matemáticas y almacenar el resultado en una variable.
+
+### Operadores de asignación en Java  
+Los operadores de asignación en Java se usan para asignar un valor a una variable. A continuación los operadores de asignación más comunes en Java:
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/b9283a09-317e-4311-b28e-7b3880dd75c7)  
+NOTA: Los operadores de asignación pueden ser utilizados con diferentes tipos de datos como int, float, double, etc.
+
+Ejemplos
+Aquí te muestro algunos ejemplos de operadores de asignación en código Java:
+
+* Asignación (=): Se utiliza para asignar un valor a una variable. Por ejemplo: int a = 5;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/6953295c-49d6-4939-af4f-acf3b3210d4a)
+
+* Asignación por suma (+=): Se utiliza para sumar un valor a una variable y asignar el resultado a la misma variable. Por ejemplo: int a = 5; a += 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/5e02a423-00ea-40d9-85ad-7418624d8b64)
+
+* Asignación por resta (-=): Se utiliza para restar un valor a una variable y asignar el resultado a la misma variable. Por ejemplo: int a = 5; a -= 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/44edbf2d-7a8f-4592-9e58-e45fdc838479)
+
+* Asignación por multiplicación (*=): Se utiliza para multiplicar un valor a una variable y asignar el resultado a la misma variable. Por ejemplo: int a = 5; a *= 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/bd07ea4c-3b07-4c0a-b99a-9482140282f8)
+
+* Asignación por división (/=): Se utiliza para dividir un valor a una variable y asignar el resultado a la misma variable. Por ejemplo: int a = 5; a /= 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/a55c03c4-243e-49a2-8aca-1e361ebda468)
+
+* Asignación por módulo (%=): Se utiliza para obtener el resto de una división y asignar el resultado a la misma variable. Por ejemplo: int a = 5; a %= 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/2b815086-9e1f-41e5-9042-0ce8942c782b)
+
+En cada uno de estos ejemplos se utilizan operadores de asignación para modificar el valor de una variable y asignar un nuevo valor.
