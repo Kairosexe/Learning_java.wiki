@@ -28,3 +28,44 @@ Si en todos los casos no aciertan, se ejecuta el bloque predeterminado. Por lo t
 Ejemplo en codigo:  
 ![2023-05-22 (16)](https://github.com/Kairosexe/Learning_java/assets/107740360/764cc585-d32f-4190-bdf7-4c93da97700f)
 
+***
+
+## Operadores
+
+Java tiene varios tipos de operadores que se utilizan para realizar operaciones matemáticas, lógicas y de comparación en expresiones.  
+
+Algunos de los operadores más comunes en Java incluyen:  
+
+* Aritméticos
+* Asignación
+* Comparación
+* Lógicos
+
+Es importante tener en cuenta el orden de precedencia de los operadores, ya que esto determina en qué orden se evalúan las expresiones. Por ejemplo, la multiplicación se evalúa antes que la adición en una expresión aritmética.
+
+### Operadores aritméticos en Java  
+Los operadores aritméticos en Java se utilizan para realizar operaciones matemáticas básicas como suma, resta, multiplicación, división y módulo. A continuación los operadores aritméticos más comunes en Java:
+
+![Screenshot 2023-05-25 at 12-54-55 ▷ Operadores en Java → 【 Tutorial de Java - 2023 】](https://github.com/Kairosexe/Learning_java/assets/107740360/42106f7b-1ddf-4dc9-a818-e7107b9ca2a8)
+
+NOTA: Es importante tener en cuenta que cuando se usan operaciones con números con punto decimal, el resultado puede ser un número con punto decimal, eso dependerá de si se utiliza un tipo de dato double o float.
+
+Ejemplos:  
+Aquí te muestro algunos ejemplos de operadores aritméticos en código Java:
+
+* Suma (+): Se utiliza para sumar dos números. Por ejemplo: int a = 2 + 3;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/5e8e71ff-1df5-49b1-9c2a-dca9aed216bb)
+
+* Resta (-): Se utiliza para restar dos números. Por ejemplo: int a = 5 - 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/97db4583-5511-403c-a79a-298f716abae9)
+
+* Multiplicación (*): Se utiliza para multiplicar dos números. Por ejemplo: int a = 4 * 3;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/833d3ee4-6f55-43b4-a998-ac36859905eb)
+
+* División (/): Se utiliza para dividir dos números. Por ejemplo: int a = 6 / 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/748fac0d-26d1-4b3d-82b7-f049167644e7)
+
+* Módulo (%): Se utiliza para obtener el resto de una división. Por ejemplo: int a = 7 % 2;
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/84e1fa97-5401-47d7-8068-87f8bf93d33f)
+
+Cada uno de estos ejemplos utilizan operadores aritméticos básicos para realizar operaciones matemáticas y almacenar el resultado en una variable.
