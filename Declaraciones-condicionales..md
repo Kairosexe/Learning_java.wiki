@@ -97,3 +97,34 @@ Aquí te muestro algunos ejemplos de operadores de asignación en código Java:
 ![image](https://github.com/Kairosexe/Learning_java/assets/107740360/2b815086-9e1f-41e5-9042-0ce8942c782b)
 
 En cada uno de estos ejemplos se utilizan operadores de asignación para modificar el valor de una variable y asignar un nuevo valor.
+
+### Operadores de comparación  
+
+Los operadores de comparación en Java se utilizan para comparar dos valores y determinar si son iguales o diferentes. A continuación los operadores de comparación más comunes en Java:
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/d4cf6265-85fa-47f7-b3ff-eca79a4708c1)
+
+NOTA: Es importante mencionar que estos operadores devuelven un valor booleano (true o false), y son utilizados en conjunto con estructuras de control como if, while, for para tomar decisiones en el flujo de ejecución del programa.
+
+Ejemplos
+
+Aquí te muestro algunos ejemplos de operadores de comparación o relacionales en código Java:
+
+* Igualdad (==): Se utiliza para comparar si dos valores son iguales. Por ejemplo: int a = 5, b = 3; if(a == b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/d6fa6fac-82c5-4411-8bc0-0dca346c93ec)
+
+* Desigualdad (!=): Se utiliza para comparar si dos valores son diferentes. Por ejemplo: int a = 5, b = 3; if(a != b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/66e04c20-256f-4706-b3f5-ce51abbab29f)
+
+* Mayor que (>): Se utiliza para comparar si un valor es mayor que otro. Por ejemplo: int a = 5, b = 3; if(a > b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/3a2f7bb2-a157-4e67-b21d-1f8270d0ba9b)
+
+* Menor que (<): Se utiliza para comparar si un valor es menor que otro. Por ejemplo: int a = 5, b = 3; if(a < b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/36b86aa7-9ec1-495b-bf56-38207136dede)
+
+* Mayor o igual que (>=): Se utiliza para comparar si un valor es mayor o igual que otro. Por ejemplo: int a = 5, b = 3; if(a >= b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/ca50be20-a0bc-494e-b6f1-d55e0083cdaf)
+
+* Menor o igual que (<=): Se utiliza para comparar si un valor es menor o igual que otro. Por ejemplo: int a = 5, b = 3; if(a <= b) { /* código */ }
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/7af11cf0-867a-48b0-8834-5cd0ea4c84b9)
+
+En cada uno de estos ejemplos se utilizan operadores de comparación para comparar dos valores y determinar si son iguales o diferentes. 
