@@ -12,12 +12,12 @@ SI la condición “if” no se cumple, retorna como resultado lo de la condici�
 
 
 **Ejemplo else if:**  
-Las declaraciones “else if”, las condiciones se verifican de arriba hacia abajo ,si la primera condición es acertada, el segundo y el tercer bloque no se ejecutaran, pero si el primer ”if”  no es acertado, se usara el segundo bloque. Esta verificación continúa hasta que alguna condición sea acertada.  
+Las condiciones se verifican de arriba hacia abajo, si la primera condición es acertada, el segundo y el tercer bloque no se ejecutaran, pero si el primer ”if”  no es acertado, se usara el segundo bloque. Esta verificación continúa hasta que alguna condición sea acertada.  
 ![3](https://github.com/Kairosexe/Learning_java/assets/107740360/4981c402-26b0-4935-9629-3e16ea359d99)
 
 
 **Ejemplo switch:**  
-Esta es otra versión de la declaración condicional. Hace que los códigos sean más limpios y legibles que las convencionales declaraciones condicionales “if”, “else”, “else if”.
+Esta es otra versión de las estructuras de control condicional. Hace que los códigos sean más limpios y legibles que las convencionales declaraciones condicionales “if”, “else”, “else if”.
 En la expresión switch, cada bloque se termina con la palabra clave “break”. Las declaraciones en switch se expresan con casos.
 Si en todos los casos no aciertan, se ejecuta el bloque predeterminado. Por lo tanto, a partir del ejemplo de código anterior, el valor predeterminado se ejecutará ya que ninguno de los casos de la prueba 1, 2 y 3 es acertado.
 (El resultado predeterminado en esta expresión es “myDay = 4;”).  
