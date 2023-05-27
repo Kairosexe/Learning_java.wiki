@@ -66,3 +66,23 @@
 **`git fsck`:** Realiza una comprobación de integridad del sistema de archivos Git, identificando objetos corruptos. 
 
 **`git prune`:** Elimina objetos ya que no apuntan a ningún objeto en ninguna rama accesible.
+
+### Estructura de un mensaje de commit
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/71b6b4ba-7637-4782-9f18-b82e246e83f4)
+
+### Tipos de commits  
+
+* **feat:** Una nueva característica o funcionalidad.
+* **fix:** Un error corregido.
+* **BREAKING CHANGE:** Un cambio que contenga esta palabra en el footer del mensaje o un signo ! despues del tipo o scope, rompe la compatibilidad con versiones anteriores.
+
+Se permiten también los siguientes tipos:  
+
+* **build:** Cambios que afectan el sistema de compilación o dependencias externas (ej. cambios en el package.json).
+* **ci:** Cambios en nuestros archivos y scripts de configuración de integración continua.
+* **docs:** Cambios en la documentación.
+* **chore:** Otros cambios que no afectan el código fuente.
+* **perf:** Un cambio de código que mejora el rendimiento.
+* **refactor:** Un cambio de código que no corrige un error ni agrega una característica.
+* **style:** Cambios que no afectan el significado del código (espacios en blanco, formato, puntos y comas faltantes, etc).
+* **test:** Agregar pruebas faltantes o corregir pruebas existentes.
