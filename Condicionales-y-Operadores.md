@@ -124,3 +124,23 @@ Aquí te muestro algunos ejemplos de operadores de comparación o relacionales e
 ![image](https://github.com/Kairosexe/Learning_java/assets/107740360/7af11cf0-867a-48b0-8834-5cd0ea4c84b9)
 
 En cada uno de estos ejemplos se utilizan operadores de comparación para comparar dos valores y determinar si son iguales o diferentes. 
+
+### Operadores lógicos  
+Los operadores lógicos en Java se utilizan para combinar expresiones booleanas (verdaderas o falsas) y producir un resultado final booleano. Los operadores lógicos comunes en Java son:  
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/4b8718fc-11db-482b-b95b-39c71af52fee)
+
+Aquí te muestro algunos ejemplos de operadores lógicos en código Java:  
+
+* Operador AND (&&): Este operador se utiliza para combinar dos expresiones booleanas y producir un resultado verdadero solo si ambas expresiones son verdaderas. Por ejemplo:  
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/4392e1b0-f4c4-4b44-8366-106b85cba75a)
+
+* Operador OR (||): Este operador se utiliza para combinar dos expresiones booleanas y producir un resultado verdadero si al menos una de las expresiones es verdadera. Por ejemplo:  
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/068a67d0-39cf-4d32-9baf-103cac1eaa55)
+
+* Operador NOT (!): Este operador se usa para negar una expresión booleana. Si la expresión original es verdadera, el resultado de la negación será falso, y viceversa. Por ejemplo:  
+![image](https://github.com/Kairosexe/Learning_java/assets/107740360/a91260f4-4f92-48e9-9295-1ba42d3b4ff7)
+
+Estos son solo algunos ejemplos simples de cómo se utilizan los operadores lógicos en Java. En la programación real, estos operadores se utilizan en combinación con otras instrucciones y estructuras de control para lograr un propósito específico.  
+
+Es importante mencionar que estos operadores son cortocircuitos, esto quiere decir que si el primero es falso en un AND o verdadero en un OR, el resultado ya está determinado, y no se evalúa el segundo valor.
+
