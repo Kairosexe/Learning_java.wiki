@@ -1,4 +1,4 @@
-Los arrays se debe oensar en ellos como una estructura de datos la cual permite almacenar datos de un mismo tipo. El tamaño que uno le asigna al array es fijo, no hay manera de modificarlo mas adelante. Aqui el indice es comenzando desde el "0" y se finaliza con "n-1".
+Los arrays se debe pensar en ellos como una estructura de datos la cual permite almacenar datos de un mismo tipo. El tamaño que uno le asigna al array es fijo, no hay manera de modificarlo mas adelante. Aquí el indice es comenzando desde el "0" y se finaliza con "n-1".
 
 ### Inicializar un Array.
 ~~~
@@ -36,7 +36,7 @@ Por ejemplo, para acceder al tercer elemento lo haríamos de la siguiente forma:
 // Lectura de su valor.
 char x = arrayCaracteres[2];
 
-// Asignación de un valor. Como se puede comprobar se pone el número dos, que coincide con eltercer elemento. Ya que comodijimos anteriormente elprimer elemento es el cero.
+// Asignación de un valor. Como se puede comprobar se pone el número dos, que coincide con el tercer elemento. Ya que como dijimos anteriormente el primer elemento es el cero.
 
 arrayCaracteres[2] = 'b';
 
