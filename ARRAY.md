@@ -1,4 +1,3 @@
-# ARRAY
 Los arrays se debe oensar en ellos como una estructura de datos la cual permite almacenar datos de un mismo tipo. El tamaño que uno le asigna al array es fijo, no hay manera de modificarlo mas adelante. Aqui el indice es comenzando desde el "0" y se finaliza con "n-1".
 
 ### Inicializar un Array.
